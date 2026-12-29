@@ -81,7 +81,8 @@ const PUBLICATIONS: Paper[] = [
     year: '2027',
     abstract: 'GRASP is an agentic retrieval system that jointly optimizes accuracy and token efficiency for multi-hop QA. It decomposes queries into dependency-aware plans, scales sub-agents to question complexity, and retrieves via a novel three-layer hierarchical graph of entities, propositions, and passages. GRASP achieves highest QA accuracy on MuSiQue and 2WikiMultihopQA while using 40–50% fewer tokens than IRCoT+HippoRAG2.',
     links: [
-      { label: 'OpenReview', href: '#' },
+      { label: 'PDF', href: 'https://arxiv.org/pdf/2605.16598' },
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2605.16598' },
     ],
     underReview: false,
   },
