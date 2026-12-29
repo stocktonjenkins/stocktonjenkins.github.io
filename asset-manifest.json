@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.js": "/static/js/main.19bcc19d.js",
+    "main.js": "/static/js/main.22963583.js",
     "static/js/5959.1be5fde0.chunk.js": "/static/js/5959.1be5fde0.chunk.js",
     "static/js/6179.9d4401e4.chunk.js": "/static/js/6179.9d4401e4.chunk.js",
     "static/js/7299.49c316c2.chunk.js": "/static/js/7299.49c316c2.chunk.js",
@@ -140,7 +140,7 @@
     "static/media/KaTeX_Size3-Regular.woff": "/static/media/KaTeX_Size3-Regular.7947224e8a9914fa332b.woff",
     "static/media/KaTeX_Size3-Regular.woff2": "/static/media/KaTeX_Size3-Regular.e1951519f6f0596f7356.woff2",
     "index.html": "/index.html",
-    "main.19bcc19d.js.map": "/static/js/main.19bcc19d.js.map",
+    "main.22963583.js.map": "/static/js/main.22963583.js.map",
     "5959.1be5fde0.chunk.js.map": "/static/js/5959.1be5fde0.chunk.js.map",
     "6179.9d4401e4.chunk.js.map": "/static/js/6179.9d4401e4.chunk.js.map",
     "7299.49c316c2.chunk.js.map": "/static/js/7299.49c316c2.chunk.js.map",
@@ -202,6 +202,6 @@
     "1804.85015e2d.chunk.js.map": "/static/js/1804.85015e2d.chunk.js.map"
   },
   "entrypoints": [
-    "static/js/main.19bcc19d.js"
+    "static/js/main.22963583.js"
   ]
 }
